@@ -1,0 +1,203 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* BODY */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* APP CONTAINER */
+.app {
+  width: 340px;
+  min-height: 600px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 25px;
+  backdrop-filter: blur(20px);
+  padding: 20px;
+  box-shadow: 0 0 40px rgba(0,0,0,0.5);
+  position: relative;
+  overflow: hidden;
+}
+
+/* HEADER */
+h1 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* INPUT */
+input[type="time"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 15px;
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+/* STATUS */
+#status {
+  text-align: center;
+  margin: 15px 0;
+  font-size: 14px;
+  color: #00ffd5;
+}
+
+/* BUTTON BASE */
+button {
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s ease;
+  margin-top: 8px;
+}
+
+/* BUTTON STYLES */
+.btn {
+  width: 100%;
+  font-weight: bold;
+}
+
+.primary {
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+}
+
+.warning {
+  background: linear-gradient(45deg, #ffb347, #ffcc33);
+  color: black;
+}
+
+.danger {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  color: white;
+}
+
+/* BUTTON HOVER */
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255,255,255,0.3);
+}
+
+/* ACTION BUTTONS */
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* TASK OPTIONS */
+#taskOptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+#taskOptions button {
+  flex: 1 1 45%;
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+/* TASK BOX */
+#taskBox {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.08);
+  text-align: center;
+}
+
+/* INPUT ANSWER */
+#answer {
+  width: 80%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: none;
+  text-align: center;
+}
+
+/* MOVEMENT */
+#movementBox {
+  margin-top: 15px;
+  padding: 10px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 15px;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* CAMERA */
+#camera {
+  margin-top: 15px;
+  border-radius: 15px;
+  width: 100%;
+  border: 2px solid rgba(255,255,255,0.2);
+}
+
+/* CAPTURE BUTTON */
+#captureBtn {
+  width: 100%;
+  background: linear-gradient(45deg, #00ff87, #60efff);
+  color: black;
+  font-weight: bold;
+}
+
+/* GLOW ANIMATION */
+@keyframes glow {
+  0% { box-shadow: 0 0 5px #00ffd5; }
+  50% { box-shadow: 0 0 20px #00ffd5; }
+  100% { box-shadow: 0 0 5px #00ffd5; }
+}
+
+/* ACTIVE STATUS GLOW */
+#status {
+  animation: glow 2s infinite;
+}
+
+/* SCREEN ANIMATION */
+.screen {
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* SCROLL FIX */
+.app {
+  overflow-y: auto;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 400px) {
+  .app {
+    width: 95%;
+  }
+}

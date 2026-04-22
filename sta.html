@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Alarm App</title>
+  <link rel="stylesheet" href="dta.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div class="screen active" id="home">
+    <h1>⏰ Alarm</h1>
+
+    <input type="time" id="alarmTime">
+    <button class="btn primary" onclick="setAlarm()">Set Alarm</button>
+
+    <h2 id="status">No alarm set</h2>
+
+    <div class="actions">
+      <button class="btn warning" onclick="snoozeAlarm()">Snooze</button>
+      <button class="btn danger" onclick="showTask()">Stop</button>
+    </div>
+
+    <!-- TASK OPTIONS -->
+    <div id="taskOptions" style="display:none; margin-top:15px;">
+      <button onclick="startMathTask()">🧠 Math</button>
+      <button onclick="startMovementTask()">🚶 Move</button>
+      <button onclick="startVoiceTask()">🎤 Voice</button>
+      <button onclick="startCameraTask()">📷 Camera</button>
+    </div>
+
+    <!-- MATH -->
+    <div id="taskBox" style="display:none;">
+      <p id="question"></p>
+      <input type="number" id="answer">
+      <button onclick="checkAnswer()">Submit</button>
+    </div>
+
+    <!-- MOVEMENT -->
+    <div id="movementBox" style="display:none;">
+      <p>Steps: <span id="steps">0</span></p>
+    </div>
+
+    <!-- CAMERA -->
+    <video id="camera" width="200" autoplay style="display:none;"></video>
+    <button id="captureBtn" onclick="captureImage()" style="display:none;">
+      Capture
+    </button>
+
+  </div>
+
+</div>
+
+<audio id="alarmSound" src="Feeling praud Indian army's Jung ke maidan me kabhi na harte staus remix song (online-audio-converter.com).mp3"></audio>
+
+<script src="dta.js"></script>
+
+</body>
+</html>
